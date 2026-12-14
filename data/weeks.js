@@ -178,7 +178,7 @@ window.WEEKLY_DATA = [
       {
         group: "個案申請評估中", item: "rPP 多功能掛繩", stage: 1, expected: "待定",
         note: "不符紡織品類別技術規格，改走個案申請。",
-        details: ["目前正在整理個案申請內容", "同步請東昌打樣新的款式"],
+        details: ["目前正在整理個案申請資料", "同步請東昌打樣新的款式"],
         change: "up"
       }
     ],
