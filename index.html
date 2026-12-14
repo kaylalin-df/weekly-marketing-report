@@ -433,7 +433,10 @@
           </div>
           ${a.blockers ? `<div class="blocker"><b>卡關：</b>${esc(a.blockers)}</div>` : ""}
         </div>`).join("");
-      html += `</div></section>`;
+      html += `</div>`;
+      const wp = w.workPlan;
+      if (wp && (wp.items || []).length) html += `<div class="card" style="margin-top:14px"><h3 style="margin:0 0 4px;font-size:16px">${I.arrow} ${esc(wp.title || "接下來要完成的工作")}</h3>${wp.intro ? `<p style="margin:0 0 6px;color:var(--ink-2);font-size:14px">${esc(wp.intro)}</p>` : ""}${topics(wp.items)}</div>`;
+      html += `</section>`;
     }
 
     // ---- 4. shares (optional) ----
