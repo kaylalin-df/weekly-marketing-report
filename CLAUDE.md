@@ -97,3 +97,12 @@
 - 客戶卡可加 `logo`（assets/ 內圖檔），左上角改顯示 logo；沒有 logo 時維持色塊＋首字。W47：瀚克寶寶/QBEBE（logo_qbebe.png）、台灣日鑛金屬（logo_jx.png）、年青人眼鏡（logo_youngman.png；注意是「年青人」不是「年輕人」）。
 - outreach 可用 `board {title, stats[{value,label,sub}], lines[{k,text}]}` 取代「每月成效＋電話開發＋開發歷程」三張卡（W47 起，Kayla 2026-11-16 要求簡化）：board 內含下一步／待討論。W47 起不放 monthly、hot、timeline，統計格也拿掉電話那格；電話開發口徑寫「約 30 家」（系統互動紀錄 22 家，Kayla 指定約 30 家）。
 - W47 新增膳魔師（既有客戶，2026 聯名回收預計 11 月底結案、rPP 收納袋已結案）：2027 延續合作、本週討論合約（階段放「議約」）、客戶想要 DIY 活動提案。logo：`assets/logo_thermos.png`（來源 D:/DF/品牌LOGO/Thermos_logo.svg.png）。公開頁不寫成交金額。
+
+## 目前狀態（2026-12-14）
+
+- 新增 W50（2026/11/16–12/11，W48–W50 彙整）。資料來源：行銷工作台 11/30、12/7 兩週的本週回報、任務卡、11/27 會議。
+- W50 不放 outreach（Kayla 要求新客戶開發先不寫）。
+- 客戶：新增美光、南茂科技（環教展覽延到明年）、遠東百貨、寶豐香皂；膳魔師、年青人眼鏡、瀚克寶寶沿用。台灣日鑛金屬已婉拒結案、台灣曼寧（失敗）不放。酷柏光學、頑皮世界、建興儲存科技、鮮乳坊用 `prospectsNotes` 一句帶過。
+- `topics[].points` 不支援 `{text, hl}`（會顯示 [object Object]），只有 `details` 與 `labelsIntro.points` 支援。
+- 授證活動 12/21 出席：塑膠類為業務部經理小短，紡織類為行銷部襄理 Sophia。
+- 行銷工作進度不放：業務推廣簡報、循環服務總表、GA4 交接（Kayla 指定）。
