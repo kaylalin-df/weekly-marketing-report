@@ -427,9 +427,9 @@
       html += wk.map(a => `
         <div class="card wcard">
           <div class="wh"><div class="t">${esc(a.name)}</div>${a.status ? `<span class="wst ${a.status === "已完成" ? "done" : ""}">${esc(a.status)}</span>` : ""}</div>
-          <div class="ai-lists">
+          <div class="ai-lists"${(a.next || []).length ? "" : ` style="grid-template-columns:1fr"`}>
             <div><h4>${I.check} 已完成</h4>${li(a.done)}</div>
-            <div><h4>${I.arrow} 下一步</h4>${li(a.next)}</div>
+            ${(a.next || []).length ? `<div><h4>${I.arrow} 下一步</h4>${li(a.next)}</div>` : ""}
           </div>
           ${a.blockers ? `<div class="blocker"><b>卡關：</b>${esc(a.blockers)}</div>` : ""}
         </div>`).join("");
