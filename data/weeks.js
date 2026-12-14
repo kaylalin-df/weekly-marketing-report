@@ -134,33 +134,27 @@ window.WEEKLY_DATA = [
     },
     labels: [
       {
-        group: "rPP 產品線（五項）", item: "rPP 再生布料－單紗", stage: 5, expected: "—",
+        group: "rPP 產品線（四項通過）", item: "rPP 再生布料－單紗", stage: 5, expected: "—",
         note: "循環標誌審查通過。",
         details: ["10/5 補件重送後審查通過"],
         change: "same"
       },
       {
-        group: "rPP 產品線（五項）", item: "rPP 再生布料－複紗", stage: 5, expected: "—",
+        group: "rPP 產品線（四項通過）", item: "rPP 再生布料－複紗", stage: 5, expected: "—",
         note: "循環標誌審查通過。",
         details: ["9/29 送件，審查通過"],
         change: "same"
       },
       {
-        group: "rPP 產品線（五項）", item: "rPP 識別證套", stage: 5, expected: "—",
+        group: "rPP 產品線（四項通過）", item: "rPP 識別證套", stage: 5, expected: "—",
         note: "循環標誌審查通過。",
         details: ["10/2 送件，審查通過"],
         change: "same"
       },
       {
-        group: "rPP 產品線（五項）", item: "rPP 名片盒", stage: 5, expected: "—",
+        group: "rPP 產品線（四項通過）", item: "rPP 名片盒", stage: 5, expected: "—",
         note: "循環標誌審查通過。",
         details: ["10/2 送件，審查通過", "後市場追蹤：6 個樣品 11/25 已寄 SGS 檢測"],
-        change: "same"
-      },
-      {
-        group: "rPP 產品線（五項）", item: "rPP 多功能掛繩", stage: 1, expected: "待定",
-        note: "不符紡織品類別技術規格，平台建議改走個案申請。",
-        details: ["待評估個案申請所需文件後重新準備"],
         change: "same"
       },
       {
@@ -201,20 +195,10 @@ window.WEEKLY_DATA = [
         change: "up"
       },
       {
-        group: "個案申請評估中", item: "HDPE 瓶器", stage: 1, expected: "待定",
-        note: "原「塑膠容器」類別僅限繳回收處理費的製造業者申請，品牌販售業者不符。",
-        details: ["改走個案申請：循環材料＋可重複填充"],
-        change: "same"
-      },
-      {
-        group: "暫緩／停止", item: "雨傘", stage: 1, expected: "停止",
-        note: "資源循環署仍認定雨傘無法申請，停止執行。",
-        change: "same"
-      },
-      {
-        group: "暫緩／停止", item: "PVC 地板", stage: 1, expected: "停止",
-        note: "環境部態度明確，不接受 PVC，停止執行。",
-        change: "same"
+        group: "個案申請評估中", item: "rPP 多功能掛繩", stage: 1, expected: "待定",
+        note: "不符紡織品類別技術規格，改走個案申請。",
+        details: ["目前正在整理個案申請內容", "同步請東昌打樣新的款式"],
+        change: "up"
       }
     ],
 
