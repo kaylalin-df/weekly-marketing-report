@@ -89,54 +89,25 @@ window.WEEKLY_DATA = [
         change: "new"
       },
       {
-        name: "寶豐香皂", industry: "香皂製造", stage: 2,
-        update: "廠內使用 rHDPE 塑膠罐，將盤點其他可回收的塑膠；已初步討論完，客戶評估中。",
+        name: "年青人眼鏡", logo: "assets/logo_youngman.png", industry: "眼鏡零售", stage: 3,
+        update: "客戶門市原本就有在回收隱形眼鏡盒，希望把回收的 PP 盒再生成循環產品，做成閉循環。原子筆與袋款的報價都已提供，客戶評估要做哪一種，預計明年執行。",
         topics: [
-          { title: "合作方向", tag: "評估中", points: [
-            "盤點廠內可回收的塑膠",
-            "對方長期協助街友，可討論轉介街友參與回收（結合協會）",
-            "可承接禮盒代工與填充"
+          { title: "閉循環需求", tag: "門市回收", tagType: "done", points: [
+            "門市原本就有在回收隱形眼鏡盒",
+            "希望回收的 PP 盒再生做成循環產品，形成閉循環",
+            "客戶願意聯名行銷"
           ] },
-          { title: "禮盒組合構想", tag: "規劃中", points: [
-            "香皂（沒有保存期限問題）搭配一款在地小農食品",
-            "最好結合公益單位，例如向上社會福利基金會（月餅），由小短協助介紹"
-          ] }
-        ],
-        next: "等客戶內部評估後回覆，再提出合作與禮盒方案。",
-        change: "new"
-      },
-      {
-        name: "年青人眼鏡", logo: "assets/logo_youngman.png", industry: "眼鏡零售", stage: 1,
-        update: "客戶想回收門市的隱形眼鏡 PP 盒，再生做成循環產品。隱形眼鏡盒樣品已交給 Chris 評估。",
-        topics: [
-          { title: "樣品評估", tag: "Chris 評估中", points: [
-            "隱形眼鏡盒樣品已交給 Chris 評估再生可行性"
+          { title: "報價", tag: "客戶評估中", points: [
+            "rPP 原子筆、袋款兩種報價都已提供",
+            "客戶評估要做哪一種，預計明年執行"
           ] },
-          { title: "回收處理費", tag: "待 Haha 回覆", tagType: "wait", points: [
+          { title: "回收與再生評估", tag: "待回覆", tagType: "wait", points: [
+            "隱形眼鏡盒樣品已交給 Chris 評估再生可行性",
             "約 200 kg 回收隱形眼鏡盒是否收處理費，等 Haha 回覆"
-          ] },
-          { title: "合作範圍", tag: "可聯名行銷", tagType: "done", points: [
-            "合作以回收、再生處理、循環禮品為主，客戶願意聯名行銷"
           ] }
         ],
-        next: "確認處理費與樣品評估結果後回覆客戶，接著提供 rPP 原子筆報價。",
-        change: "same"
-      },
-      {
-        name: "瀚克寶寶/QBEBE", logo: "assets/logo_qbebe.png", industry: "嬰兒副食品", stage: 5,
-        update: "10/16 開立報價單，客戶已先回簽。回收與產品下單改到明年 2～3 月執行。",
-        topics: [
-          { title: "報價與回簽", tag: "已回簽", tagType: "done", points: [
-            "循環提袋：每個 NT$235，今年約 300 個",
-            "清運：每公斤優惠價 NT$15，含回收報告書與減碳證明"
-          ] },
-          { title: "執行時程", tag: "明年 2～3 月", tagType: "wait", points: [
-            "PP 容器約 800 kg 送至回收站，由客戶自行派車",
-            "明年接續聯名回收活動、其他循環產品訂單"
-          ] }
-        ],
-        next: "明年 2～3 月執行前，與客戶確認送站日期與提袋下單數量。",
-        change: "same"
+        next: "等客戶選定品項；同時確認處理費與樣品評估結果，明年依客戶時程執行。",
+        change: "up"
       }
     ],
     prospectsNotes: {
